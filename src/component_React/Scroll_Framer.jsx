@@ -1,10 +1,19 @@
 import React from 'react'
+import {motion,useScroll} from 'motion/react';
+
+
 
 const Scrrol_Framer = () => {
+const scrollYProgress = useScroll().scrollYProgress
   return (
-    <div>
+    <div className='text-center text-white font-mono p-2'>
+      <motion.div 
+      style={{
+        scaleX:scrollYProgress
+      }}
+      className='bg-red-400 w-full h-3 fixed top-0 left-0'></motion.div>
       <h1 className='text-center font-extrabold text-white underline m-3'>Framer Animation</h1>
-      <p className='text-center text-white font-bold p-2 '>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum ut impedit quia nemo mollitia ducimus quo, magni ipsam voluptatum molestias dignissimos accusamus ea nam, nihil numquam esse accusantium delectus est!
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Harum ut impedit quia nemo mollitia ducimus quo, magni ipsam voluptatum molestias dignissimos accusamus ea nam, nihil numquam esse accusantium delectus est!
       Doloremque, perferendis placeat voluptatum eligendi cumque provident tempora reprehenderit repellat fugiat unde minima molestiae? Aspernatur alias minus quod aperiam? Tenetur deleniti aut error itaque iusto numquam veritatis, officia quis. Incidunt!
       Ad quaerat aspernatur incidunt nobis dolor error, inventore laboriosam eos, maxime optio soluta doloremque molestiae, necessitatibus explicabo consectetur? Voluptas vel delectus ratione quas odit ad enim incidunt consequuntur iste quaerat!
       Iure natus eius optio nesciunt, veniam dolorem qui ut commodi explicabo maiores, facere pariatur tempora eveniet laborum? Rem modi laborum corrupti aliquid nemo doloremque dignissimos sit, dicta nisi ea nobis.
